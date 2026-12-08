@@ -131,9 +131,9 @@
   "SPIRE/SPIFFE",
 ))
 #my-resume-skill-item("Cloud", (
-  "AWS (EC2/ECS/Lambda)",
-  "Azure (VM/Functions)",
-  "GCP (GCE/App Engine/Functions)",
+  "AWS (EC2/ECS/Lambda/Landing Zone)",
+  "Azure (VM/Functions/Landing Zone)",
+  "GCP (GCE/App Engine/Functions/Landing Zone)",
 ))
 #my-resume-skill-item("Kubernetes", (
   "Talos Linux",
