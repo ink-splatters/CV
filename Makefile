@@ -1,43 +1,40 @@
-# Root-level Typst sources and their PDF outputs
 TYPS := $(wildcard *.typ)
-PDFS := $(TYPS:.typ=.pdf)
+COMPILED_PDFS := $(TYPS:.typ=.pdf)
+SANITIZED_PDFS := $(TYPS:.typ=.sanitized.pdf)
+PDFS := $(COMPILED_PDFS) $(SANITIZED_PDFS)
 
-# Guard function to ensure nix-shell environment
 define check-nix-env
 	$(if $(IN_NIX_SHELL),,$(error Run 'nix develop' first))
 endef
 
-# Build a PDF from its corresponding Typst source
-%.pdf: %.typ lib/lib.typ
+$(COMPILED_PDFS): %.pdf: %.typ lib/lib.typ
 	@$(check-nix-env)
 	typst compile $< $@
 
+$(SANITIZED_PDFS): %.sanitized.pdf: %.pdf
+	gs -o $@ -sDEVICE=pdfwrite -dPrinted=true -dPreserveAnnots=false $<
+
 .PHONY: build
-build: $(PDFS) ## build all PDFs
+build: $(PDFS)
 
 .PHONY: open
-open: build ## open CV
-	open cv.pdf
-
-.PHONY: letter-open
-letter-open: build ## open cover letter
-	open cover-letter.pdf
+open: $(COMPILED_PDFS)
+	open $(COMPILED_PDFS)
 
 .PHONY: all
-all: build open ## build all PDFs and open CV
+all: build
 
 .PHONY: rebuild
-rebuild: clean build ## rebuild all PDFs
+rebuild: clean build
 
-.PHONY: format
-format: ## format code
+.PHONY: fmt format
+format:
 	nix fmt .
 
-.PHONY: fmt
-fmt: format ## alias for format
+fmt: format
 
 .PHONY: clean
-clean: ## remove generated PDFs
+clean:
 	$(RM) $(PDFS)
 
 # Delete targets on error to prevent partial builds
