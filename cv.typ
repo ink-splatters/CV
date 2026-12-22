@@ -119,7 +119,98 @@
   "Firecracker",
 ))
 
+#my-resume-skill-section("Hyperscalers")
+#my-resume-skill-item("AWS", (
+  "EC2",
+  "ECS/ECR",
+  "EKS/Karpenter",
+  "Fargate",
+  "λ & Step Functions",
+  "Bedrock",
+  "VPC",
+  "PrivateLink",
+  "ELB (ALB/NLB)",
+  "Route 53",
+  "API Gateway",
+  "CloudFront",
+  "S3",
+  "EBS",
+  "RDS/Aurora",
+  "DynamoDB",
+  "ElastiCache",
+  "SQS",
+  "Kafka/MSK",
+  "SNS",
+  "EventBridge",
+  "IAM",
+  "Cognito",
+  "KMS",
+  "CloudWatch",
+  "X-Ray",
+  (),
+))
+
+
+#my-resume-skill-item("Azure", (
+  "VMs",
+  "AKS/NAP",
+  "ACR",
+  "Azure Functions/Durable Functions",
+  "VNet",
+  "Private Link",
+  "App Gateway",
+  "Load Balancer",
+  "Azure DNS",
+  "Blob Storage",
+  "MySQL",
+  "PostgreSQL",
+  "Azure SQL",
+  "Cosmos DB",
+  "Service Bus / Event Hubs (Kafka)",
+  "Entra ID (Azure AD)",
+  "RBAC",
+  "Key Vault",
+  "Azure Monitor",
+  "Log Analytics",
+  "Application Insights",
+  (),
+))
+
+#my-resume-skill-item("GCP", (
+  "Compute Engine (GCE)",
+  "App Engine",
+  "GKE/Autopilot/NAP",
+  "Artifact Registry",
+  "Cloud Run",
+  "Cloud Functions/Workflows",
+  "Vertex AI",
+  "VPC",
+  "Private Service Connect",
+  "Cloud Load Balancing",
+  "Cloud DNS",
+  "Cloud CDN",
+  "Cloud Storage (GCS)",
+  "Persistent Disk",
+  "Filestore",
+  "Cloud SQL",
+  "AlloyDB",
+  "Firestore",
+  "Bigtable",
+  "Memorystore",
+  "Cloud Tasks",
+  "Managed Service for Apache Kafka",
+  "Pub/Sub",
+  "Eventarc",
+  "Cloud IAM",
+  "Cloud KMS",
+  "Secret Manager",
+  "Cloud Monitoring",
+  "Cloud Logging",
+  "Cloud Trace",
+))
+
 #my-resume-skill-section("Platform & Infrastructure")
+
 #my-resume-skill-item("Bare metal / Neocloud", (
   "TPM 2.0/Keylime",
   "iPXE",
@@ -130,11 +221,7 @@
   "Confidential Containers (CoCo)/Trustee",
   "SPIRE/SPIFFE",
 ))
-#my-resume-skill-item("Cloud", (
-  "AWS (EC2/ECS/Lambda/Landing Zone)",
-  "Azure (VM/Functions/Landing Zone)",
-  "GCP (GCE/App Engine/Functions/Landing Zone)",
-))
+
 #my-resume-skill-item("Kubernetes", (
   "Talos Linux",
   "k3s",
@@ -150,8 +237,8 @@
   "kube-vip",
   "MetalLB",
   (),
-  "Strimzi",
-  "CloudNativePG",
+  "Strimzi (Kafka)",
+  "CNPG",
   "cert-manager",
   "Prometheus Operator",
   "kube-state-metrics",
@@ -160,9 +247,6 @@
   "Terraform",
   "Tofu Controller",
   "Ansible",
-  "CDK",
-  "CloudFormation",
-  "Bicep/ARM templates",
   "NixOps4",
 ))
 #my-resume-skill-item("CI/CD & GitOps", (
@@ -170,14 +254,11 @@
   "Argo CD",
   "GitHub Actions",
   "GitLab CI/CD",
-  "Azure DevOps",
 ))
 #my-resume-skill-item("Observability", (
   "Prometheus",
   "Grafana/LGTM",
   "OTel/OTLP",
-  "CloudWatch/X-Ray",
-  "Azure Monitor/App Insights",
 ))
 
 #my-resume-skill-section("Security")
@@ -193,8 +274,6 @@
 #my-resume-skill-item("IAM/IdPs", (
   "OAuth 2.0/OIDC (PKCE/mTLS/DPoP)",
   "SAML",
-  "Entra ID/Azure AD",
-  "Cognito",
   "Auth0",
 ))
 #my-resume-skill-item("Cryptography", (
@@ -267,7 +346,6 @@
 #my-resume-skill-section("Data")
 #my-resume-skill-item("DBs", (
   "Postgres (PostGIS, TimescaleDB)",
-  "DynamoDB",
   "MySQL",
   "Cassandra",
   "MongoDB",
@@ -280,11 +358,8 @@
   "Valkey",
 ))
 #my-resume-skill-item("Object storage", (
-  "S3",
   "MinIO",
   "RustFS",
-  "Azure Blob",
-  "GCS",
 ))
 #my-resume-skill-item("Messaging", (
   "Kafka",
@@ -357,7 +432,7 @@
   ],
 ))
 
-#pagebreak()
+// #pagebreak()
 
 = Work Experience
 
