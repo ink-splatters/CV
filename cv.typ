@@ -115,6 +115,7 @@
   "Cloud Hypervisor",
   "LXC/Incus",
   "Docker Engine/containerd",
+  "Podman",
   "Kata containers",
   "Firecracker",
 ))
@@ -244,7 +245,7 @@
   "kube-state-metrics",
 ))
 #my-resume-skill-item("IaC", (
-  "Terraform",
+  "Terraform / Opentofu",
   "Tofu Controller",
   "Ansible",
   "NixOps4",
